@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurdish (Turkey) ancestry, G25 calculator and shared cM — by King Mo</title>
+<meta name="description" content="116 Kurdish_Turkey.DG samples modelled with Neolithic, Bronze Age, Iron Age and Medieval G25 calculators, your own G25 calculator, and shared cM matching against your raw DNA file. Made by King Mo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23b03ab8%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-size=%2214%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Arial%22 font-weight=%22bold%22%3EKM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="kd.css">
+</head>
+<body>
+<div class="site">
+<div class="kd">
+  <header id="intro">
+    <h1 class="kd-title">Kurdish (Turkey) samples — ancestry breakdown</h1>
+    <p class="kd-sub">The same 116 Kurdish_Turkey.DG samples modelled with sources from four periods, your own G25 calculator, and how much DNA your raw DNA file shares with each of them. Pick a tab below.</p>
+  </header>
+  <div class="kd-card" id="sample-lookup">
+    <h2>Look up a sample</h2>
+    <div class="kd-kitbar">
+      <label for="lookup-input" class="kd-vh">Sample ID</label>
+      <input id="lookup-input" class="kd-search" type="search" list="lookup-list" placeholder="Search a sample, e.g. SRS8752190" autocomplete="off" spellcheck="false">
+      <datalist id="lookup-list" data-draw="lookuplist"></datalist>
+      <button type="button" class="kd-btn" id="lookup-clear"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Clear</button>
+    </div>
+    <div class="kd-lookout" data-draw="lookup"></div>
+  </div>
+
+  <nav class="kd-tabs" role="tablist" aria-label="Period">
+    <button class="kd-tabbtn" role="tab" data-tab="neolithic" aria-selected="true">Neolithic</button>
+    <button class="kd-tabbtn" role="tab" data-tab="bronze-age" aria-selected="false">Bronze Age</button>
+    <button class="kd-tabbtn" role="tab" data-tab="iron-age" aria-selected="false">Iron Age</button>
+    <button class="kd-tabbtn" role="tab" data-tab="medieval" aria-selected="false">Medieval</button>
+    <button class="kd-tabbtn" role="tab" data-tab="shared-cm" aria-selected="false">Shared cM</button>
+    <button class="kd-tabbtn" role="tab" data-tab="g25-calculator" aria-selected="false">G25 calculator</button>
+  </nav>
+
+  <section class="kd-tab" id="neolithic" data-p="neo">
+    <p class="kd-lede">With Neolithic sources, the average of the <b data-draw="n">—</b> samples is about <b><span data-draw="avgval" data-k="Zagros_N">—</span></b>% Zagros farmer, <b><span data-draw="avgval" data-k="Anatolian_N">—</span></b>% Anatolian farmer, <b><span data-draw="avgval" data-k="Levant_N">—</span></b>% Levantine farmer, <b><span data-draw="avgval" data-k="Yamnaya">—</span></b>% Steppe Yamnaya and <b><span data-draw="avgval" data-k="CHG">—</span></b>% Caucasus hunter-gatherer. Fit distances average <b data-draw="dist" data-f="meanDist">—</b> (lower is a closer fit), from <b data-draw="dist" data-f="bestDist">—</b> to <b data-draw="dist" data-f="worstDist">—</b>.</p>
+
+    <div class="kd-card" id="neolithic-average">
+      <h2>Average make-up — Neolithic</h2>
+      <div class="kd-chart dash-skeleton" data-draw="avgbar" style="min-height:40px"></div>
+      <ul class="kd-legend">
+      <li><span class="kd-sw" data-sw="0"></span><span>Zagros farmer</span><span class="kd-val"><span data-draw="avgval" data-k="Zagros_N">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Zagros_N" data-f="min">—</span>–<span data-draw="avgval" data-k="Zagros_N" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="1"></span><span>Anatolian farmer</span><span class="kd-val"><span data-draw="avgval" data-k="Anatolian_N">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Anatolian_N" data-f="min">—</span>–<span data-draw="avgval" data-k="Anatolian_N" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="2"></span><span>Levantine farmer</span><span class="kd-val"><span data-draw="avgval" data-k="Levant_N">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Levant_N" data-f="min">—</span>–<span data-draw="avgval" data-k="Levant_N" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="3"></span><span>Steppe Yamnaya</span><span class="kd-val"><span data-draw="avgval" data-k="Yamnaya">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Yamnaya" data-f="min">—</span>–<span data-draw="avgval" data-k="Yamnaya" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="4"></span><span>Caucasus hunter-gatherer</span><span class="kd-val"><span data-draw="avgval" data-k="CHG">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="CHG" data-f="min">—</span>–<span data-draw="avgval" data-k="CHG" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="5"></span><span>Other (East &amp; South Asian)</span><span class="kd-val"><span data-draw="avgval" data-k="Other">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Other" data-f="min">—</span>–<span data-draw="avgval" data-k="Other" data-f="max">—</span>%</span></li>
+      </ul>
+    </div>
+
+    <div class="kd-card" id="neolithic-spread">
+      <h2>How much each component varies — Neolithic</h2>
+      <p class="kd-sub">Each dot is one sample; the dark tick is the average. Tap or hover a dot to see which sample it is.</p>
+      <div class="kd-chart dash-skeleton" data-draw="strip" style="min-height:260px"></div>
+    </div>
+
+    <div class="kd-card" id="neolithic-samples">
+      <h2>Every sample, side by side — Neolithic</h2>
+      <div class="kd-controls">
+        <label for="neolithic-sort">Sort by</label>
+        <select class="dash-select kd-sort" id="neolithic-sort" aria-label="Sort samples by"><option value="">Original order</option><option value="Zagros_N">Zagros farmer (high → low)</option><option value="Anatolian_N">Anatolian farmer (high → low)</option><option value="Levant_N">Levantine farmer (high → low)</option><option value="Yamnaya">Steppe Yamnaya (high → low)</option><option value="CHG">Caucasus hunter-gatherer (high → low)</option><option value="Other">Other (high → low)</option><option value="distance">Fit distance (best first)</option></select>
+      </div>
+      <p class="kd-sub">Same colors as the legend. The number on the right is each sample's fit distance. Tap or hover a bar for the full breakdown.</p>
+      <div class="kd-chart dash-skeleton" data-draw="bars" style="min-height:400px"></div>
+    </div>
+
+    <div class="kd-card" id="neolithic-table">
+      <h2>All numbers — Neolithic</h2>
+      <div class="kd-tablewrap">
+        <table class="kd-table">
+          <thead><tr><th>Sample</th><th>Distance</th><th>Zagros</th><th>Anatolian</th><th>Levant</th><th>Yamnaya</th><th>CHG</th><th>Yellow R.</th><th>Mongolia</th><th>Amur</th><th>AASI</th></tr></thead>
+          <tbody data-draw="tbody"></tbody>
+        </table>
+      </div>
+      <p class="kd-note">The table follows the sort chosen above.</p>
+    </div>
+  </section>
+
+  <section class="kd-tab" id="bronze-age" data-p="bronze" hidden>
+    <p class="kd-lede">With Bronze Age sources, the average of the <b data-draw="n">—</b> samples is about <b><span data-draw="avgval" data-k="Hurrian">—</span></b>% Hurrian civilization, <b><span data-draw="avgval" data-k="Oxus">—</span></b>% Oxus civilization (BMAC), <b><span data-draw="avgval" data-k="Anatolia_BA">—</span></b>% Bronze Age Anatolia, <b><span data-draw="avgval" data-k="Andronovo">—</span></b>% Andronovo culture and <b><span data-draw="avgval" data-k="Kura_Araxes">—</span></b>% Kura-Araxes culture. Fit distances average <b data-draw="dist" data-f="meanDist">—</b> (lower is a closer fit), from <b data-draw="dist" data-f="bestDist">—</b> to <b data-draw="dist" data-f="worstDist">—</b>.</p>
+    <p class="kd-caveat">Hurrian, Bronze Age Anatolia and Kura-Araxes overlap a lot, so the model trades them against each other from sample to sample. Andronovo (steppe) is the most stable column here.</p>
+
+    <div class="kd-card" id="bronze-age-average">
+      <h2>Average make-up — Bronze Age</h2>
+      <div class="kd-chart dash-skeleton" data-draw="avgbar" style="min-height:40px"></div>
+      <ul class="kd-legend">
+      <li><span class="kd-sw" data-sw="0"></span><span>Hurrian civilization</span><span class="kd-val"><span data-draw="avgval" data-k="Hurrian">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Hurrian" data-f="min">—</span>–<span data-draw="avgval" data-k="Hurrian" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="1"></span><span>Oxus civilization (BMAC)</span><span class="kd-val"><span data-draw="avgval" data-k="Oxus">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Oxus" data-f="min">—</span>–<span data-draw="avgval" data-k="Oxus" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="2"></span><span>Bronze Age Anatolia</span><span class="kd-val"><span data-draw="avgval" data-k="Anatolia_BA">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Anatolia_BA" data-f="min">—</span>–<span data-draw="avgval" data-k="Anatolia_BA" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="3"></span><span>Andronovo culture</span><span class="kd-val"><span data-draw="avgval" data-k="Andronovo">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Andronovo" data-f="min">—</span>–<span data-draw="avgval" data-k="Andronovo" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="4"></span><span>Kura-Araxes culture</span><span class="kd-val"><span data-draw="avgval" data-k="Kura_Araxes">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Kura_Araxes" data-f="min">—</span>–<span data-draw="avgval" data-k="Kura_Araxes" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="5"></span><span>Other (Ulaanzukh, Indus Valley)</span><span class="kd-val"><span data-draw="avgval" data-k="Other">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Other" data-f="min">—</span>–<span data-draw="avgval" data-k="Other" data-f="max">—</span>%</span></li>
+      </ul>
+    </div>
+
+    <div class="kd-card" id="bronze-age-spread">
+      <h2>How much each component varies — Bronze Age</h2>
+      <p class="kd-sub">Each dot is one sample; the dark tick is the average. Tap or hover a dot to see which sample it is.</p>
+      <div class="kd-chart dash-skeleton" data-draw="strip" style="min-height:260px"></div>
+    </div>
+
+    <div class="kd-card" id="bronze-age-samples">
+      <h2>Every sample, side by side — Bronze Age</h2>
+      <div class="kd-controls">
+        <label for="bronze-age-sort">Sort by</label>
+        <select class="dash-select kd-sort" id="bronze-age-sort" aria-label="Sort samples by"><option value="">Original order</option><option value="Hurrian">Hurrian civilization (high → low)</option><option value="Oxus">Oxus civilization (BMAC) (high → low)</option><option value="Anatolia_BA">Bronze Age Anatolia (high → low)</option><option value="Andronovo">Andronovo culture (high → low)</option><option value="Kura_Araxes">Kura-Araxes culture (high → low)</option><option value="Other">Other (high → low)</option><option value="distance">Fit distance (best first)</option></select>
+      </div>
+      <p class="kd-sub">Same colors as the legend. The number on the right is each sample's fit distance. Tap or hover a bar for the full breakdown.</p>
+      <div class="kd-chart dash-skeleton" data-draw="bars" style="min-height:400px"></div>
+    </div>
+
+    <div class="kd-card" id="bronze-age-table">
+      <h2>All numbers — Bronze Age</h2>
+      <div class="kd-tablewrap">
+        <table class="kd-table">
+          <thead><tr><th>Sample</th><th>Distance</th><th>Hurrian</th><th>Oxus</th><th>Anatolia BA</th><th>Andronovo</th><th>Kura-Araxes</th><th>Ulaanzukh</th><th>Indus</th></tr></thead>
+          <tbody data-draw="tbody"></tbody>
+        </table>
+      </div>
+      <p class="kd-note">The table follows the sort chosen above.</p>
+    </div>
+  </section>
+
+  <section class="kd-tab" id="iron-age" data-p="iron" hidden>
+    <p class="kd-lede">With Iron Age sources, the average of the <b data-draw="n">—</b> samples is about <b><span data-draw="avgval" data-k="Pre_Iranic">—</span></b>% Pre-Iranic, <b><span data-draw="avgval" data-k="Armenia_Hell">—</span></b>% Armenia Hellenistic, <b><span data-draw="avgval" data-k="Yaz_Avestan">—</span></b>% Yaz culture / Avestan, <b><span data-draw="avgval" data-k="Assyrian_IA">—</span></b>% Assyrian Iron Age and <b><span data-draw="avgval" data-k="Anatolia_IA">—</span></b>% Anatolia IA–Hellenistic. Fit distances average <b data-draw="dist" data-f="meanDist">—</b> (lower is a closer fit), from <b data-draw="dist" data-f="bestDist">—</b> to <b data-draw="dist" data-f="worstDist">—</b>.</p>
+    <p class="kd-caveat">Pre-Iranic, Armenia Hellenistic and Assyrian Iron Age are genetically close, so the model often swaps one for another: a sample can show 0% of one and 60% of another without being really different. Compare their combined total rather than each column on its own.</p>
+
+    <div class="kd-card" id="iron-age-average">
+      <h2>Average make-up — Iron Age</h2>
+      <div class="kd-chart dash-skeleton" data-draw="avgbar" style="min-height:40px"></div>
+      <ul class="kd-legend">
+      <li><span class="kd-sw" data-sw="0"></span><span>Pre-Iranic</span><span class="kd-val"><span data-draw="avgval" data-k="Pre_Iranic">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Pre_Iranic" data-f="min">—</span>–<span data-draw="avgval" data-k="Pre_Iranic" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="1"></span><span>Armenia Hellenistic</span><span class="kd-val"><span data-draw="avgval" data-k="Armenia_Hell">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Armenia_Hell" data-f="min">—</span>–<span data-draw="avgval" data-k="Armenia_Hell" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="2"></span><span>Yaz culture / Avestan</span><span class="kd-val"><span data-draw="avgval" data-k="Yaz_Avestan">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Yaz_Avestan" data-f="min">—</span>–<span data-draw="avgval" data-k="Yaz_Avestan" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="3"></span><span>Assyrian Iron Age</span><span class="kd-val"><span data-draw="avgval" data-k="Assyrian_IA">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Assyrian_IA" data-f="min">—</span>–<span data-draw="avgval" data-k="Assyrian_IA" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="4"></span><span>Anatolia IA–Hellenistic</span><span class="kd-val"><span data-draw="avgval" data-k="Anatolia_IA">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Anatolia_IA" data-f="min">—</span>–<span data-draw="avgval" data-k="Anatolia_IA" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="5"></span><span>Other (Gandhara, Proto-Turkic-Mongolic)</span><span class="kd-val"><span data-draw="avgval" data-k="Other">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Other" data-f="min">—</span>–<span data-draw="avgval" data-k="Other" data-f="max">—</span>%</span></li>
+      </ul>
+    </div>
+
+    <div class="kd-card" id="iron-age-spread">
+      <h2>How much each component varies — Iron Age</h2>
+      <p class="kd-sub">Each dot is one sample; the dark tick is the average. Tap or hover a dot to see which sample it is.</p>
+      <div class="kd-chart dash-skeleton" data-draw="strip" style="min-height:260px"></div>
+    </div>
+
+    <div class="kd-card" id="iron-age-samples">
+      <h2>Every sample, side by side — Iron Age</h2>
+      <div class="kd-controls">
+        <label for="iron-age-sort">Sort by</label>
+        <select class="dash-select kd-sort" id="iron-age-sort" aria-label="Sort samples by"><option value="">Original order</option><option value="Pre_Iranic">Pre-Iranic (high → low)</option><option value="Armenia_Hell">Armenia Hellenistic (high → low)</option><option value="Yaz_Avestan">Yaz culture / Avestan (high → low)</option><option value="Assyrian_IA">Assyrian Iron Age (high → low)</option><option value="Anatolia_IA">Anatolia IA–Hellenistic (high → low)</option><option value="Other">Other (high → low)</option><option value="distance">Fit distance (best first)</option></select>
+      </div>
+      <p class="kd-sub">Same colors as the legend. The number on the right is each sample's fit distance. Tap or hover a bar for the full breakdown.</p>
+      <div class="kd-chart dash-skeleton" data-draw="bars" style="min-height:400px"></div>
+    </div>
+
+    <div class="kd-card" id="iron-age-table">
+      <h2>All numbers — Iron Age</h2>
+      <div class="kd-tablewrap">
+        <table class="kd-table">
+          <thead><tr><th>Sample</th><th>Distance</th><th>Pre-Iranic</th><th>Armenia Hell.</th><th>Yaz/Avestan</th><th>Assyrian IA</th><th>Anatolia IA</th><th>Gandhara</th><th>Proto-Turkic</th></tr></thead>
+          <tbody data-draw="tbody"></tbody>
+        </table>
+      </div>
+      <p class="kd-note">The table follows the sort chosen above.</p>
+    </div>
+  </section>
+
+  <section class="kd-tab" id="medieval" data-p="medieval" hidden>
+    <p class="kd-lede">With Medieval sources, the average of the <b data-draw="n">—</b> samples is about <b><span data-draw="avgval" data-k="Iranian_Plateau">—</span></b>% Iranian Plateau, <b><span data-draw="avgval" data-k="Armenian">—</span></b>% Armenian, <b><span data-draw="avgval" data-k="Assyrian">—</span></b>% Assyrian, <b><span data-draw="avgval" data-k="Byzantine_Anatolian">—</span></b>% Byzantine Anatolian and <b><span data-draw="avgval" data-k="Kartvelian">—</span></b>% Kartvelian. Fit distances average <b data-draw="dist" data-f="meanDist">—</b> (lower is a closer fit), from <b data-draw="dist" data-f="bestDist">—</b> to <b data-draw="dist" data-f="worstDist">—</b>.</p>
+    <p class="kd-caveat">Armenian, Assyrian and Iranian Plateau sources are close relatives, so the model trades them against each other: compare their combined share rather than each one alone.</p>
+
+    <div class="kd-card" id="medieval-average">
+      <h2>Average make-up — Medieval</h2>
+      <div class="kd-chart dash-skeleton" data-draw="avgbar" style="min-height:40px"></div>
+      <ul class="kd-legend">
+      <li><span class="kd-sw" data-sw="0"></span><span>Iranian Plateau</span><span class="kd-val"><span data-draw="avgval" data-k="Iranian_Plateau">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Iranian_Plateau" data-f="min">—</span>–<span data-draw="avgval" data-k="Iranian_Plateau" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="1"></span><span>Armenian</span><span class="kd-val"><span data-draw="avgval" data-k="Armenian">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Armenian" data-f="min">—</span>–<span data-draw="avgval" data-k="Armenian" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="2"></span><span>Assyrian</span><span class="kd-val"><span data-draw="avgval" data-k="Assyrian">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Assyrian" data-f="min">—</span>–<span data-draw="avgval" data-k="Assyrian" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="3"></span><span>Byzantine Anatolian</span><span class="kd-val"><span data-draw="avgval" data-k="Byzantine_Anatolian">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Byzantine_Anatolian" data-f="min">—</span>–<span data-draw="avgval" data-k="Byzantine_Anatolian" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="4"></span><span>Kartvelian</span><span class="kd-val"><span data-draw="avgval" data-k="Kartvelian">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Kartvelian" data-f="min">—</span>–<span data-draw="avgval" data-k="Kartvelian" data-f="max">—</span>%</span></li>
+      <li><span class="kd-sw" data-sw="5"></span><span>Other (Turkic, Khorasan, Indian Subcontinent)</span><span class="kd-val"><span data-draw="avgval" data-k="Other">—</span>%</span><span class="kd-rng">range <span data-draw="avgval" data-k="Other" data-f="min">—</span>–<span data-draw="avgval" data-k="Other" data-f="max">—</span>%</span></li>
+      </ul>
+    </div>
+
+    <div class="kd-card" id="medieval-spread">
+      <h2>How much each component varies — Medieval</h2>
+      <p class="kd-sub">Each dot is one sample; the dark tick is the average. Tap or hover a dot to see which sample it is.</p>
+      <div class="kd-chart dash-skeleton" data-draw="strip" style="min-height:260px"></div>
+    </div>
+
+    <div class="kd-card" id="medieval-samples">
+      <h2>Every sample, side by side — Medieval</h2>
+      <div class="kd-controls">
+        <label for="medieval-sort">Sort by</label>
+        <select class="dash-select kd-sort" id="medieval-sort" aria-label="Sort samples by"><option value="">Original order</option><option value="Iranian_Plateau">Iranian Plateau (high → low)</option><option value="Armenian">Armenian (high → low)</option><option value="Assyrian">Assyrian (high → low)</option><option value="Byzantine_Anatolian">Byzantine Anatolian (high → low)</option><option value="Kartvelian">Kartvelian (high → low)</option><option value="Other">Other (high → low)</option><option value="distance">Fit distance (best first)</option></select>
+      </div>
+      <p class="kd-sub">Same colors as the legend. The number on the right is each sample's fit distance. Tap or hover a bar for the full breakdown.</p>
+      <div class="kd-chart dash-skeleton" data-draw="bars" style="min-height:400px"></div>
+    </div>
+
+    <div class="kd-card" id="medieval-table">
+      <h2>All numbers — Medieval</h2>
+      <div class="kd-tablewrap">
+        <table class="kd-table">
+          <thead><tr><th>Sample</th><th>Distance</th><th>Iranian Plat.</th><th>Armenian</th><th>Assyrian</th><th>Byz. Anatolian</th><th>Kartvelian</th><th>Turkic</th><th>Khorasan</th><th>Indian Subc.</th></tr></thead>
+          <tbody data-draw="tbody"></tbody>
+        </table>
+      </div>
+      <p class="kd-note">The table follows the sort chosen above.</p>
+    </div>
+  </section>
+
+  <section class="kd-tab" id="shared-cm" hidden>
+    <div class="kd-card" id="check-your-dna">
+      <h2>Check your own DNA against the 116 Kurdish Turkey samples</h2>
+      <p class="kd-sub">Pick your raw DNA file: a .txt in 23andMe format, build 37 (23andMe, AncestryDNA, MyHeritage, FTDNA or a WGS Extract kit). Only .txt files are accepted. The file is read and compared inside your own browser; it is never uploaded or saved, and nothing is kept after you close the page.</p>
+      <div class="kd-kitbar">
+        <input type="file" id="kit-file" class="kd-vh" accept=".txt,text/plain">
+        <label for="kit-file" class="kd-btn kd-btn-primary" id="kit-choose">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0l-5 5m5-5l5 5M5 20h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Choose DNA file (.txt)
+        </label>
+        <button type="button" class="kd-btn" id="kit-reset" disabled><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Clear</button>
+      </div>
+      <div class="kd-kitout" data-draw="kitcheck">—</div>
+    </div>
+    <p class="kd-caveat">Matching is unphased (like GEDmatch one-to-one), so 7–10 cM segments can still be chance matches. Segments need at least 7 cM and 500 SNPs on the GRCh37 genetic map. Segments that cross a centromere or sit in the chr15 (20–29 Mb) or HLA (chr6 28–34 Mb) hotspots count in the total but are left out of "reliable" and shown striped. Only the about 780,000 SNPs that the samples share with common DNA-test chips are compared.</p>
+  </section>
+
+  <section class="kd-tab" id="g25-calculator" hidden>
+    <div class="kd-card" id="g25-calc">
+      <h2>Your own G25 calculator</h2>
+      <p class="kd-sub">Paste G25 coordinates, one person per line: a name, then 25 numbers separated by commas (the scaled coordinates you get from G25). Each person is modelled with the same Neolithic, Bronze Age, Iron Age and Medieval calculators used for the 116 samples, then compared with them. With more than one line, you can switch between people. All of it runs in your browser; nothing you paste is saved.</p>
+      <label for="g25-input" class="kd-vh">G25 coordinates</label>
+      <textarea id="g25-input" class="kd-search" rows="5" spellcheck="false" placeholder="Name,0.0956,0.1056,-0.0453,…  (25 numbers)" style="font-family: var(--font-mono, monospace); font-size: var(--cds-font-size-caption); resize: vertical;"></textarea>
+      <div class="kd-kitbar">
+        <button type="button" class="kd-btn kd-btn-primary" id="g25-run">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Calculate
+        </button>
+        <button type="button" class="kd-btn" id="g25-clear" disabled><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> Clear</button>
+      </div>
+      <div class="kd-kitout" data-draw="g25out">—</div>
+    </div>
+    <p class="kd-caveat">Breakdowns from these calculators are only as good as the sources: close sources (Hurrian, Kura-Araxes and Bronze Age Anatolia; or Pre-Iranic, Armenia Hellenistic and Assyrian) trade places easily, so compare their combined share. A fit distance under about 0.03 is a reasonable fit.</p>
+  </section>
+</div>
+
+<footer class="site-foot">
+  <span class="site-credit">Made by <b>King Mo</b> · <span class="dc"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.7.1 18.2a19.9 19.9 0 0 0 6 3l1.3-2a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.8zM8.3 15.5c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7.4 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></span> Discord: <b>portgas_d_mo</b></span>
+  <span>Sample data: Kurdish_Turkey.DG genomes from Kars et al. 2021. Relationship ranges: Shared cM Project v4.</span>
+</footer>
+</div>
+<script src="d3.min.js"></script>
+<script src="dash.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
